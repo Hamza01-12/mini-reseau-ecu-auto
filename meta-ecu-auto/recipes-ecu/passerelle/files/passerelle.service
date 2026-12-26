@@ -1,0 +1,9 @@
+[Unit]
+Description=Passerelle CAN mini reseau ECU
+After=network.target
+[Service]
+ExecStart=/usr/bin/passerelle vcan0
+Restart=always
+RestartSec=2
+[Install]
+WantedBy=multi-user.target
